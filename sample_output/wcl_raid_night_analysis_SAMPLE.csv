@@ -1,0 +1,5 @@
+fight_id,name,is_boss,duration_s,raid_total,sw_pool,misery_pool,sw_uptime,misery_uptime,sw_ceiling,misery_ceiling
+1,The Lurker Below,True,140.0,4004816,1200000,2100000,0.885,0.884,0.99,0.99
+2,Vashj'ir Honor Guard,False,31.0,956173,150000,300000,0.62,0.58,0.90,0.90
+3,Lady Vashj,True,459.0,6989549,2500000,4100000,0.91,0.90,0.997,0.997
+4,Crystalcore Sentinel,False,27.0,590400,80000,160000,0.55,0.50,0.89,0.89
